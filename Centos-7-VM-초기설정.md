@@ -25,11 +25,11 @@
  - yum install epel-release
  - yum install -y https://centos7.iuscommunity.org/ius-release.rpm
  - yum install -y python36u python36u-libs python36u-devel python36u-pip   
-(pip 확인해보고 추가 yum install python-pip)
- 
+
  - ln -s /bin/python3.6 /bin/python3
  - unlink /bin/python
  - ln -s /bin/python3 /bin/python
+ - ln -s /bin/pip3.6 /bin/pip
 
  - sudo reboot
 
