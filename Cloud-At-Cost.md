@@ -10,9 +10,11 @@
  - vi /etc/sudoers 추가 (userid ALL=(ALL) NOPASSWD: ALL)
  - chmod u-w /etc/sudoers
 
-## 시간대변경
- - ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+## 기본설정
+ - (시간대변경) sudo ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+ - (옵션) vi /etc/hostname, hostname -F /etc/hostname
 
 ## yum insatall/update
  - sudo yum update -y
+ - yum install java-1.8.0-openjdk-devel.x86_64 -y
  - 
