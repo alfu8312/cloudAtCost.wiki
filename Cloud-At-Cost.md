@@ -13,8 +13,18 @@
 ## 기본설정
  - (시간대변경) sudo ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime
  - (옵션) vi /etc/hostname, hostname -F /etc/hostname
+ - (ES 5이상) sudo sysctl -w vm.max_map_count=262144
 
-## yum insatall/update
+## 기본설치(yum insatall/update)
  - sudo yum update -y
  - sudo yum install java-1.8.0-openjdk-devel.x86_64 -y
- - 
+ - wget https://downloads.lightbend.com/scala/2.11.11/scala-2.11.11.tgz
+ - sudo reboot
+
+## Hadoop + Spark
+ - wget http://apache.mirror.cdnetworks.com/hadoop/common/hadoop-2.7.4/hadoop-2.7.4.tar.gz
+ - wget http://apache.mirror.cdnetworks.com/spark/spark-2.2.0/spark-2.2.0-bin-hadoop2.7.tgz
+
+## ES + Kibana 
+ - wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.3.tar.gz
+ - wget https://artifacts.elastic.co/downloads/kibana/kibana-5.6.3-linux-x86_64.tar.gz
