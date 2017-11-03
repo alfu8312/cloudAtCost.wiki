@@ -20,10 +20,12 @@
  - sudo yum install java-1.8.0-openjdk-devel.x86_64 -y
  - wget https://downloads.lightbend.com/scala/2.11.11/scala-2.11.11.tgz
 
- (repo 추가, pip 설치)
+ (python 설치, repo 추가)
  - rpm -qa epel-release
  - yum install epel-release
- - yum install python-pip
+ - yum install -y https://centos7.iuscommunity.org/ius-release.rpm
+ - yum install -y python36u python36u-libs python36u-devel python36u-pip
+   (pip 확인해보고 추가 yum install python-pip)
 
  - sudo reboot
 
