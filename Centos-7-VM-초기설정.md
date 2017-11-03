@@ -19,8 +19,9 @@
  - sudo yum update -y
  - sudo yum install java-1.8.0-openjdk-devel.x86_64 -y
  - wget https://downloads.lightbend.com/scala/2.11.11/scala-2.11.11.tgz
+ - sudo reboot
 
- (python 설치, repo 추가)
+## python 설치, repo 추가
  - rpm -qa epel-release
  - yum install epel-release
  - yum install -y https://centos7.iuscommunity.org/ius-release.rpm
@@ -30,8 +31,13 @@
  - unlink /bin/python
  - ln -s /bin/python3 /bin/python
  - ln -s /bin/pip3.6 /bin/pip
+  ==> vi /usr/bin/yum 열어서 python => python2.7 로 변경시 다른 lib 에서 에러 발생하여 다시 2.7로 링크 변경
 
- - sudo reboot
+(conda 설치)
+ - https://docs.anaconda.com/anaconda/install/linux.html 참조
+ - wget https://repo.continuum.io/archive/Anaconda3-5.0.1-Linux-x86_64.sh
+ - yum install bzip2
+ - 가이드 따라서 설치
 
 ## Hadoop + Spark
  - wget http://apache.mirror.cdnetworks.com/hadoop/common/hadoop-2.7.4/hadoop-2.7.4.tar.gz
