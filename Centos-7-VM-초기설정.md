@@ -38,6 +38,7 @@
  - wget https://repo.continuum.io/archive/Anaconda3-5.0.1-Linux-x86_64.sh
  - yum install bzip2
  - 가이드 따라서 설치
+ - conda install -c conda-forge scrapy
 
 ## Hadoop + Spark
  - wget http://apache.mirror.cdnetworks.com/hadoop/common/hadoop-2.7.4/hadoop-2.7.4.tar.gz
