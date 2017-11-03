@@ -9,4 +9,9 @@
  - vi /etc/sudoers 추가 (userid ALL=(ALL) NOPASSWD: ALL)
  - chmod u-w /etc/sudoers
 
+## 시간대변경
+ - ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+
 ## yum insatall/update
+ - sudo yum update -y
+ - 
