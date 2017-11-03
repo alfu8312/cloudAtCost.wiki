@@ -27,6 +27,11 @@
  - yum install -y python36u python36u-libs python36u-devel python36u-pip
    (pip 확인해보고 추가 yum install python-pip)
 
+ (python ln 변경)
+ - ln -s /bin/python3.6 /bin/python3
+ - unlink /bin/python
+ - ln -s /bin/python3 /bin/python
+
  - sudo reboot
 
 ## Hadoop + Spark
