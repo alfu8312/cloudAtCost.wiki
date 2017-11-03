@@ -15,10 +15,16 @@
  - (옵션) vi /etc/hostname, hostname -F /etc/hostname
  - (ES 5이상) sudo sysctl -w vm.max_map_count=262144
 
-## 기본설치(yum insatall/update)
+## 기본설치(yum insatall/update 등)
  - sudo yum update -y
  - sudo yum install java-1.8.0-openjdk-devel.x86_64 -y
  - wget https://downloads.lightbend.com/scala/2.11.11/scala-2.11.11.tgz
+
+ (repo 추가, pip 설치)
+ - rpm -qa epel-release
+ - yum install epel-release
+ - yum install python-pip
+
  - sudo reboot
 
 ## Hadoop + Spark
