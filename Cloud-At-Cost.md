@@ -8,3 +8,5 @@
  - chmod u+w /etc/sudoers
  - vi /etc/sudoers 추가 (userid ALL=(ALL) NOPASSWD: ALL)
  - chmod u-w /etc/sudoers
+
+## yum insatall/update
