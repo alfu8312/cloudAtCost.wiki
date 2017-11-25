@@ -13,4 +13,7 @@
 
 ## 설정
  (elasticsearch)
-* 
+* (profile에 추가) 
+** ulimit -u 8192
+** ulimit -n 65536
+* sysctl -w vm.max_map_count=262144
