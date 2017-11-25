@@ -12,8 +12,7 @@
 * wget https://artifacts.elastic.co/downloads/logstash/logstash-6.0.0.tar.gz
 
 ## 설정
- (elasticsearch)
-* (profile에 추가) 
-** ulimit -u 8192
-** ulimit -n 65536
+ (elasticsearch)  
+* (profile에 추가) ulimit -u 8192
+* (profile에 추가) ulimit -n 65536
 * sysctl -w vm.max_map_count=262144
