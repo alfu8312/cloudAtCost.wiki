@@ -1,8 +1,9 @@
 ## 아키텍처
- * db+서버 : elasticsearch
- * 프론트 : vue.js + vuetify
+* db+서버 : elasticsearch
+* 프론트 : vue.js + vuetify
  * 데이타크롤링 : crontab + logstash
  * 시각화 : kibana + d3
+
 
 ## 설치
  (Elastic stack)
