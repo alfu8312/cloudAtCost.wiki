@@ -16,3 +16,7 @@
 * (profile에 추가) ulimit -u 8192
 * (profile에 추가) ulimit -n 65536
 * sysctl -w vm.max_map_count=262144
+* (elastic.yml에 추가) network.host: 0.0.0.0
+
+(kibana)
+* (kibana.yml에 추가) server.host: "0.0.0.0"
